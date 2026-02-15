@@ -50,21 +50,21 @@ figure {
 }
 
 
-figcaption p {
+figcaption > p {
   margin: 5px 0;
 }
 
 
-#tribute-info p {
+#tribute-info > p {
   text-align: left;
   margin: 10px 0;
 }
 
-#tribute-info ul {
+#tribute-info > ul {
   padding-left: 20px;
 }
 
-#tribute-info li {
+#tribute-info > li {
   margin: 8px 0;
 }
 
